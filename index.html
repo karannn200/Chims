@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scam Link 😄</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: white;
+            text-align: center;
+        }
+        .box {
+            background: rgba(0,0,0,0.25);
+            padding: 40px;
+            border-radius: 15px;
+        }
+        button {
+            padding: 12px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            margin: 10px;
+        }
+        .yes {
+            background-color: #00e676;
+            color: #000;
+        }
+        .no {
+            background-color: #ff1744;
+            color: #fff;
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h1>Will you be my Valentine? 💖</h1>
+    <button class="yes" onclick="sayYes()">Yes</button>
+    <button class="no">No</button>
+</div>
+
+<script>
+    function sayYes() {
+        document.getElementById("content").innerHTML =
+            "<h1>Thank you Chims ❤️🥰</h1>";
+    }
+</script>
+
+</body>
+</html>
